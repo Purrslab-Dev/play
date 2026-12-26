@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Purrslab Dev Play</title>
+<meta name="description" content="브라우저에서 바로 하는 게임 세 편">
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#0e1012;color:#e9e6df;font:17px/1.6 "Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;word-break:keep-all}
+header,footer{max-width:1240px;margin:auto;padding:40px 24px}
+h1{font-size:30px;line-height:1.25;letter-spacing:-.01em}
+header p,footer{color:#a6a49e}
+main{max-width:1240px;margin:auto;padding:0 24px;display:grid;gap:28px}
+a.game{position:relative;display:flex;align-items:flex-end;min-height:min(52vw,440px);border-radius:10px;overflow:hidden;color:inherit;text-decoration:none;background:#1a1d20;isolation:isolate}
+a.game img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .5s}
+a.game::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(8,9,11,.92),rgba(8,9,11,.55) 38%,transparent 70%)}
+a.game:hover img{transform:scale(1.02)}
+a.game:focus-visible{outline:3px solid #f0c070;outline-offset:4px}
+.text{width:100%;padding:28px;display:flex;gap:16px 32px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap}
+h2{font-size:32px;line-height:1.2}
+.text p{max-width:38em}
+small{display:block;font-size:15px;color:#c4c1b9}
+.go{background:#e9e6df;color:#0e1012;font-weight:700;padding:11px 24px;border-radius:6px;white-space:nowrap}
+@media(max-width:600px){.text{padding:20px}h2{font-size:25px}a.game{min-height:380px}}
+@media(prefers-reduced-motion:reduce){a.game img{transition:none}}
+</style>
+</head>
+<body>
+<header>
+<h1>Purrslab Dev Play</h1>
+<p>설치 없이 브라우저에서 바로 합니다. 키보드와 마우스가 있는 PC의 최신 Chrome이나 Edge를 권합니다.</p>
+</header>
+<main>
+<a class="game" href="../embervow-play/"><img src="embervow.jpg" alt="지하묘지에 선 붉은 망토의 기사">
+<div class="text"><div><h2>EMBERVOW: 잿불의 서약</h2><p>기사, 궁수, 마법사 중 하나로 꺼진 성화를 찾아 지하로 내려가는 액션 RPG.</p><small>개발 중인 버전입니다. WebGPU가 필요하고 내려받는 데이터가 많습니다.</small></div><span class="go">플레이</span></div></a>
+<a class="game" href="apex-coast/"><img src="apex-coast.jpg" alt="해안 도로를 달리는 경주차">
+<div class="text"><div><h2>APEX COAST</h2><p>5.4km 해안 코스에서 6대가 겨루는 레이스와 타임 어택.</p><small>게임패드와 터치 조작도 됩니다. WebGL 2가 필요합니다.</small></div><span class="go">플레이</span></div></a>
+<a class="game" href="ironveil/"><img src="ironveil.jpg" alt="총을 든 1인칭 시점의 전장">
+<div class="text"><div><h2>IRONVEIL</h2><p>세 개의 맵에서 AI와 겨루는 1인칭 슈팅.</p><small>WebGPU가 필요합니다. 첫 화면까지 10~20초쯤 걸립니다.</small></div><span class="go">플레이</span></div></a>
+</main>
+<footer>그래픽과 소리를 모두 코드로 만든 게임입니다.</footer>
+</body>
+</html>
